@@ -95,7 +95,7 @@ def ch(g):
  pp=g["position"].split();B,W,K=brd(pp[0]);sd=0 if pp[1]=="b" else 1
  qt=int(pp[2]);gp=g["plies"];lg=g["legal_moves"]
  if len(lg)==1:return lg[0]
- ms=[pmv(s,B,K,sd) for s in lg];NOD=0;TT={};bst=lg[0];d=1;LIM=8000+(24-(B|W).bit_count())*2000
+ ms=[pmv(s,B,K,sd) for s in lg];NOD=0;TT={};bst=lg[0];d=1
  while d<=32:
   try:
    sc=[];al=-MT-1
